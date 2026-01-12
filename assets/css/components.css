@@ -1,0 +1,24 @@
+/* Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 1.5rem 5%;
+    background: rgba(10, 14, 39, 0.95);
+    /* ...rest of navbar styles */
+}
+
+/* Hero section */
+.hero {
+    height: 100vh;
+    display: flex;
+    /* ...rest of hero styles */
+}
+
+/* Facilities grid */
+.facilities-grid { display: grid; gap: 2rem; }
+
+/* Pricing cards */
+.pricing-card { border-radius: 15px; padding: 3rem 2rem; }
+
+/* Include all other section-specific styles here */
