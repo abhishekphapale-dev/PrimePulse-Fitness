@@ -42,10 +42,7 @@ GYM-WEBSITE/
 ├── README.md                # Project documentation
 └── LICENSE                  # MIT License
 
-👤 Author
 
-Abhishek Phapale
-Front-End Developer
 
 📄 License
 
